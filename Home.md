@@ -33,5 +33,5 @@ Setup:
       if (Serial1.available()) Serial.write(Serial1.read());
     }
 ```
-Use the XTCU program to load and write the parameters found in the .XML config file found in the 'Extras' folder of the ZigBee_HA example. 
+Use the XTCU program to load and write the parameters found in the .XML config file found in the 'Extras' folder of the ZigBee_HA example. Technically, you could have your sketch make all these settings using "AT" commands, but most people find it easier using XTCU for the one time this is needed.
 
