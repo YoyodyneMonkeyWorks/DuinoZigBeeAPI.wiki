@@ -19,7 +19,7 @@ Setup:
     #include <SoftwareSerial.h>
     #if !defined (__AVR_ATmega32U4__) && !defined (__MK20DX128__)
       SoftwareSerial Serial1(2, 3); // Pins that you have connected your XBee's TX & RX to, if not using an Arduino Leonardo or Mega 2560
-    #endif   
+    #endif
     // After this sketch is uploaded, place a jumper between the Aruino's reset pin and 3.3v to keep the Arduino from resetting when the port is opened.
     void setup()
     {
