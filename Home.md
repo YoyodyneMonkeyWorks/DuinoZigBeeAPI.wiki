@@ -14,22 +14,22 @@ You will need:
 
 Setup:
 * You will need to to set some initial parameters in the XBee. The Digi XCTU is normally used for this. You can download it from here: https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities. You will need a means of connecting the XBee to your USB port while using XCTU with something like the Sparkfun Xbee Explorer (https://www.sparkfun.com/products/11812) or the Adafruit USB XBee Adapter (https://www.adafruit.com/products/247) Note: The Adafruit product does not have a reset switch, which can be handy. With either product, you will also need an appropriate USB cable. Alternatively, you can get by without an USB adapter by running this sketch while using XCTU:
-
-`#include <SoftwareSerial.h>`
-`#if !defined (__AVR_ATmega32U4__) && !defined (__MK20DX128__)`
-  `SoftwareSerial Serial1(2, 3); // Pins that you have connected your XBee's TX & RX to, if not using an Arduino Leonardo or Mega 2560`
-`#endif   `
-`// After this sketch is uploaded, place a jumper between the Aruino's reset pin and 3.3v to keep the Arduino from resetting when the port is opened.`
-`void setup()`
-`{`
-  `// Open serial communications and wait for port to open:`
-  `Serial.begin(9600);`
-  `Serial1.begin(9600);        // set the data rate for the second serial port (Serial1)`
-  `while (!Serial){delay(1);}; // wait for serial port to connect. Needed for native USB port only`
-`}`
-`void loop()`
-`{`
-  `if (Serial.available()) Serial1.write(Serial.read());`
-  `if (Serial1.available()) Serial.write(Serial1.read());`
-`}`
+***
+`#include <SoftwareSerial.h>
+#if !defined (__AVR_ATmega32U4__) && !defined (__MK20DX128__)
+  SoftwareSerial Serial1(2, 3); // Pins that you have connected your XBee's TX & RX to, if not using an Arduino Leonardo or Mega 2560
+#endif   
+// After this sketch is uploaded, place a jumper between the Aruino's reset pin and 3.3v to keep the Arduino from resetting when the port is opened.
+void setup()
+{
+  // Open serial communications and wait for port to open:
+  Serial.begin(9600);
+  Serial1.begin(9600);        // set the data rate for the second serial port (Serial1)
+  while (!Serial){delay(1);}; // wait for serial port to connect. Needed for native USB port only
+}
+void loop()
+{
+  if (Serial.available()) Serial1.write(Serial.read());
+  if (Serial1.available()) Serial.write(Serial1.read());
+}`
 
