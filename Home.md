@@ -34,7 +34,7 @@ Setup:
     }
 ```
 Use the XTCU program to load and write the parameters found in the .XML config file found in the 'Extras' folder of the ZigBee_HA example. Technically, you could have your sketch make all these settings using "AT" commands, but most people find it easier using XTCU for the one time this is needed. Here are the settings for the XBee 2S:
-*  
+`
 ZS=2
 NJ=5A
 NI=Arduino
@@ -47,6 +47,8 @@ AP=1
 AO=3
 PR=1FFF
 PD=1FBF
+
+`
 
 
 
