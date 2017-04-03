@@ -45,8 +45,8 @@ KY=5A6967426565416C6C69616E63653039 (Encryption Key for Home Automation)
 D7=0 (CTS flow control = disabled) 
 AP=1 (API Mode = enabled)
 AO=3 (API Output Mode = Received RF data formatted as Explicit Rx-Indicator plus unsupported ZDO request passthru)
-PR=1FFF (Pull-up Resistor Bitfield)
-PD=1FBF (Pull-up/down Direction) 
+PR=1FFF (Pull-up Resistor Bitfield = Pull up enabled on all pins)
+PD=1FBF (Pull-up/down Direction = Pin 9, DTR/Sleep_Rq/DIO8 pulled down) 
 ```
 
 
