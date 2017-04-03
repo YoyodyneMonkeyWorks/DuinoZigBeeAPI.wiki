@@ -33,7 +33,7 @@ Setup:
       if (Serial1.available()) Serial.write(Serial1.read());
     }
 ```
-Use the XTCU program to load and write the parameters found in the .XML config file found in the 'Extras' folder of the ZigBee_HA example. Technically, you could have your sketch make all these settings using "AT" commands, but most people find it easier using XTCU for the one time this is needed. Here are the settings for the XBee 2S:
+Use the XTCU program to load and write the parameters found in the .XML config file located in the 'Extras' folder of the ZigBee_HA example. Technically, you could have your sketch make all these settings using "AT" commands, but most people find it easier using XTCU for the one time this is needed. Here are the settings for the XBee 2S:
 ```
 ZS=2 (ZigBee Stack Profile = ZigBee-PRO)
 NJ=5A (Node Join Time = 90 seconds)
