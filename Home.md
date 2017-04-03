@@ -35,18 +35,18 @@ Setup:
 ```
 Use the XTCU program to load and write the parameters found in the .XML config file found in the 'Extras' folder of the ZigBee_HA example. Technically, you could have your sketch make all these settings using "AT" commands, but most people find it easier using XTCU for the one time this is needed. Here are the settings for the XBee 2S:
 ```
-ZS=2
-NJ=5A
-NI=Arduino
-NO=3
-EE=1
-EO=1
-KY=5A6967426565416C6C69616E63653039
-D7=0
-AP=1
-AO=3
-PR=1FFF
-PD=1FBF
+ZS=2 (ZigBee Stack Profile = ZigBee-PRO)
+NJ=5A (Node Join Time = 90 seconds)
+NI=Arduino (Node Identifier)
+NO=3 (Node Discovery)
+EE=1 (Encryption = dnabled)
+EO=1 (Encryption Options = Acquire / Transmit network security key unencrypted during joining)
+KY=5A6967426565416C6C69616E63653039 (Encryption Key for Home Automation)
+D7=0 (CTS flow control = disabled) 
+AP=1 (API Mode = enabled)
+AO=3 (API Output Mode = Received RF data formatted as Explicit Rx-Indicator plus unsupported ZDO request passthru)
+PR=1FFF (Pull-up Resistor Bitfield)
+PD=1FBF (Pull-up/down Direction) 
 ```
 
 
